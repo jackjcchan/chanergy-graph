@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>潛能聚｜共學地圖</title>
+      <link>https://jackjcchan.github.io/chanergy-graph</link>
+      <description>最近的 10 條筆記 on 潛能聚｜共學地圖</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>淨資產與生活體感</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node16</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node16</guid>
+    <description><![CDATA[ 書內關係 ← 財富階梯 · 包含概念 ← 六階財富梯 · 區分衡量與感受 → 收入與幸福研究 · 區分資產與收入 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>擴張與倒 U 代價</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node17</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node17</guid>
+    <description><![CDATA[ 書內關係 ← 財富階梯 · 包含概念 ← 六階財富梯 · 提示擴張代價 → 守護與相對比較 · 延伸到資源守護 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>守護與相對比較</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node18</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node18</guid>
+    <description><![CDATA[ 書內關係 ← 財富階梯 · 包含概念 ← 擴張與倒 U 代價 · 延伸到資源守護 → 行動與傳承 · 延伸到資源運用 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>行動與傳承</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node19</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node19</guid>
+    <description><![CDATA[ 書內關係 ← 財富階梯 · 包含概念 ← 守護與相對比較 · 延伸到資源運用 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>收入與幸福研究</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node20</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node20</guid>
+    <description><![CDATA[ 書內關係 ← 財富階梯 · 包含概念 ← 淨資產與生活體感 · 區分資產與收入 → 心理、社交、身體、時間財富 · 延伸到非金錢財富 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>心理、社交、身體、時間財富</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node21</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node21</guid>
+    <description><![CDATA[ 書內關係 ← 財富階梯 · 包含概念 ← 收入與幸福研究 · 延伸到非金錢財富 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>從工具到夥伴</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node22</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node22</guid>
+    <description><![CDATA[ 書內關係 ← 工作者的AI共智模式 · 包含概念 → AI 作聯結機器 · 導向 → 人機任務分工 · 導向 ← 個人成長與能力擴張 · 回看目標 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>AI 作聯結機器</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node23</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node23</guid>
+    <description><![CDATA[ 書內關係 ← 工作者的AI共智模式 · 包含概念 ← 從工具到夥伴 · 導向 → 人類策展與查證 · 支援 ← 人類策展與查證 · 約束 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>人類策展與查證</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node24</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node24</guid>
+    <description><![CDATA[ 書內關係 ← 工作者的AI共智模式 · 包含概念 ← AI 作聯結機器 · 支援 → AI 作聯結機器 · 約束 → 人機任務分工 · 導向 ← 人機任務分工 · 須連回 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item><item>
+    <title>體系／職位／任務拆分</title>
+    <link>https://jackjcchan.github.io/chanergy-graph/node25</link>
+    <guid>https://jackjcchan.github.io/chanergy-graph/node25</guid>
+    <description><![CDATA[ 書內關係 ← 工作者的AI共智模式 · 包含概念 → 人機任務分工 · 前置於 . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 14:34:23 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
